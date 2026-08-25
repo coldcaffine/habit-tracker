@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fafafa; color: #222; }
+input, button { font-size: 14px; padding: 8px 10px; border-radius: 6px; border: 1px solid #ccc; }
+button { cursor: pointer; background: #111; color: white; border: none; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
