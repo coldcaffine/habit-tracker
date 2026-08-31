@@ -6,3 +6,4 @@ python-jose[cryptography]==3.3.0
 passlib[bcrypt]==1.7.4
 python-multipart==0.0.9
 alembic==1.13.2
+bcrypt==4.0.1
